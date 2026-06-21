@@ -1,1 +1,1 @@
-{"session_id": "460208b0-354d-4005-839a-bd2d240fa120", "seq": 6, "reads": {"server/src/app.ts": 2, "server/src/env.ts": 4}, "edits": {"server/src/env.ts": 6}, "nudged": [], "stale_notified": []}
+{"session_id": "a3280437-fb60-4d28-9aaa-58ebad168665", "seq": 1, "reads": {"deploy/install.sh": 1}, "edits": {}, "nudged": [], "stale_notified": []}
