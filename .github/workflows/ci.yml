@@ -18,7 +18,7 @@ jobs:
     name: Lint Bash (syntax + shellcheck)
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
 
       - name: bash -n su tutti gli script
         run: |
@@ -58,7 +58,7 @@ jobs:
     name: Dependency audit (npm)
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
       - uses: actions/setup-node@v6
         with:
           node-version: '22'
@@ -78,7 +78,7 @@ jobs:
     name: Lint server (tsc --noEmit)
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
       - uses: actions/setup-node@v6
         with:
           node-version: '22'
@@ -105,7 +105,7 @@ jobs:
     name: Frontend React (typecheck + lint + test + build)
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
       - uses: actions/setup-node@v6
         with:
           node-version: '22'
@@ -167,7 +167,7 @@ jobs:
       NODE_ENV: test
       LOG_LEVEL: error
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
       - uses: actions/setup-node@v6
         with:
           node-version: '22'
@@ -205,7 +205,7 @@ jobs:
     name: Validate SQL migrations
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
 
       - name: Pattern + ordine progressivo
         run: |
@@ -265,7 +265,7 @@ jobs:
     name: i18n coverage (parità EN/FR/ES vs IT)
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
       - uses: actions/setup-python@v6
         with:
           python-version: '3.11'
@@ -307,7 +307,7 @@ jobs:
     name: Audit dimensioni file
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
       - name: Verifica nessun file > 5 MB
         run: |
           set -e
@@ -359,7 +359,7 @@ jobs:
       # 10/15min in prod) così i login admin↔commissario ripetuti non vengono
       # bloccati.
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
       - uses: actions/setup-node@v6
         with:
           node-version: '22'
